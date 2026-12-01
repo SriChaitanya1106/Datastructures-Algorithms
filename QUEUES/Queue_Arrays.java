@@ -54,9 +54,9 @@ public class Queue_Arrays {
         q.add(2);
         q.add(3);
 
-        while(!q.isEmpty()){
-            System.out.println(q.peek());
-            q.remove();
+        while(!Queue.isEmpty()){
+            System.out.println(Queue.peek());
+            Queue.remove();
         }
     }
 }
